@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jamesleo | Portfolio</title>
+  <link rel="stylesheet" href="STYLE.css">
+ 
+</head>
+<body>
+
+  <div class="grid-container">
+    <!-- Header -->
+    <header class="grid-item header">
+      <h1>Jamesleo's Portfolio</h1>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="grid-item nav">
+      <h2>Navigation</h2>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Main -->
+    <main class="grid-item main">
+      <section id="about" class="content-card">
+        <h2>About Me</h2>
+        <p>
+          Hello! I'm <b>Jamesleo</b>, a designer and developer who loves crafting beautiful and intuitive web experiences.
+          With a background in UI/UX and a passion for clean code, I enjoy bringing creative ideas to life.
+        </p>
+      </section>
+
+      <section id="skills" class="content-card">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-item"><h3>Java</h3></div>
+          <div class="skill-item"><h3>HTML5</h3></div>
+          <div class="skill-item"><h3>CSS3</h3></div>
+          <div class="skill-item"><h3>Git</h3></div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="content-card">
+        <h2>Portfolio</h2>
+        <div class="portfolio-grid">
+          <a href="#" class="project-card">
+            <img src="image.jpg" alt="Sample Image" class="responsive-img">
+
+          </a>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="content-card">
+        <h2>Contact Me</h2>
+        <form>
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea rows="4" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="grid-item footer">
+      <p>&copy; 2025 Jamesleo. All rights reserved.</p>
+    </footer>
+  </div>
+
+</body>
+</html>
